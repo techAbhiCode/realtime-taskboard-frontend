@@ -98,6 +98,9 @@ const LoginPage = () => {
                 />
                 <Button type="submit">Login</Button>
                 {error && <ErrorMessage>{error}</ErrorMessage>}
+                <p style={{ textAlign: 'center', marginTop: '1rem' }}>
+                    Don't have an account? <Link to="/register">Register here</Link>
+                </p>
             </Form>
         </PageContainer>
     );
